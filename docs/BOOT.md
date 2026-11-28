@@ -1533,7 +1533,7 @@ conditional and subsequent compound/tail/metadata preparation. See
 
 ## Memory-core MM3B8C: metadata and validation complete
 
-MM3B8C4 GREEN/BLUE is promoted on 2026-11-28:
+MM3B8C4 GREEN/BLUE was promoted on 2026-11-28:
 
 `76a1de3c0bf42009f482fb82d85ef78a16569167892f40266270e7d1b8c30c00`
 
@@ -1549,3 +1549,20 @@ C4 qualified the original head validation and zero-bad decision
 across the complete selected release traversal; later preparation
 and buddy insertion remain excluded. See CURRENT.md and
 `2026-11-28-mm-core-init-mm3b8c-phase-proof.md`.
+
+## Memory-core MM3B8D1: head normalization and pre-clear boundary
+
+MM3B8D1 GREEN/BLUE is the promoted MAINLINE BOOT:
+
+`8dbe2ad0d58d94a725fdb6ad4065eadfd7898a1734556f86c5872a1bacaef80a`
+
+Source `2568432e4ea0850a4bf523da95b6f59068812cb0`; immediate rollback C4
+`76a1de3c0bf42009f482fb82d85ef78a16569167892f40266270e7d1b8c30c00`. Both clean Brommer kernel builds and both loader/BOOT
+pairs reproduced exactly. BOOT envelope remains unchanged: 57,671,680
+bytes, header v1, page size 2048, kernel slot 48,424,984; only embedded
+Image and legacy header ID differ from C4. Known stale AVB descriptor
+failure retained, not cryptographic validation. D1 proves the original
+head private/flags normalization after genuine validation, before
+data-page clearing or later preparation/buddy work.
+
+See `CURRENT.md` and `2026-11-28-mm-core-init-mm3b8d1-proof.md`.

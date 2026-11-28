@@ -18,30 +18,29 @@ The newest exact BOOT that has passed:
 This is the normal progression parent and routine rollback target for the next
 mainline tranche.
 
-Current promoted MAINLINE checkpoint (MM3B8C4 GREEN/BLUE):
+Current promoted MAINLINE checkpoint (MM3B8D1 GREEN/BLUE):
+
+`8dbe2ad0d58d94a725fdb6ad4065eadfd7898a1734556f86c5872a1bacaef80a`
+
+Kernel source: `2568432e4ea0850a4bf523da95b6f59068812cb0`
+
+Every selected admitted chunk completed original C4 validation and the
+original head cpupid/private/flags normalization before the D1 completion
+and return. Nonzero full traversal, positive-order tail witness, per-zone
+managed publication, global totalram zero, slab unavailable and IRQ-masked
+CPU0 continuity preserved. No data-page clearing or buddy insertion.
+
+Immediate previous proven checkpoint (MM3B8C4 GREEN/BLUE):
 
 `76a1de3c0bf42009f482fb82d85ef78a16569167892f40266270e7d1b8c30c00`
 
 Kernel source: `948d674a23f4571228c7b088c49967e83d3efd92`
 
-C metadata/validation phase complete. Every selected chunk completed
-the original enabled head validator and genuine zero-bad decision
-after cumulative C3 effects; at least one completed positive-order
-chunk and all its selected tails validated. Full nonzero traversal,
-per-zone managed publication, withheld global totalram, slab unavailable,
-IRQ-masked CPU0 continuity and fresh bridge remain qualified.
-No later preparation, buddy insertion or mem_init.
-
-Immediate previous proven checkpoint (MM3B8C3 GREEN/BLUE):
-
-`73edf29e3a160baa227439b45eabb272e4a49ec0ac10a70781f9ec630f818b20`
-
-Kernel source: `af9c624f814aa0763ee9b36eca54a460a949fe6b`
-
 All deeper promoted checkpoints preserved; original B1 GOLD inconclusive,
 failed MM3B8 and unflashed preguard C2 are not promoted rollback parents.
-See `2026-11-28-mm-core-init-mm3b8c-phase-proof.md`.
-New phase plan/review and cadence acceptance required before advancing.
+See `2026-11-28-mm-core-init-mm3b8d1-proof.md` and the historical C-phase proof.
+D2 pre-clear safety foundation remains OPEN; no D2 implementation before
+the mandatory data-PA/mapping/lifetime/unpoisoned-memory/access gates close.
 
 ### Android RECOVERY checkpoint
 

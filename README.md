@@ -73,30 +73,29 @@ Generated binaries and compiler build trees do not belong in Git.
 
 ## Current proven kernel boundary
 
-Current proven kernel source: `948d674a23f4571228c7b088c49967e83d3efd92`
+Current proven kernel source: `2568432e4ea0850a4bf523da95b6f59068812cb0`
 
-Current proven BOOT: `76a1de3c0bf42009f482fb82d85ef78a16569167892f40266270e7d1b8c30c00`
+Current proven BOOT: `8dbe2ad0d58d94a725fdb6ad4065eadfd7898a1734556f86c5872a1bacaef80a`
 
-MM3B8C4 physically passed the accepted complete stable GREEN/BLUE striped
-decoder (operator report). Every selected chunk completes the cumulative
-C3 prefix, original enabled head validator and genuine zero-bad gate.
-Every selected positive-order tail completes actual enabled validation,
-with at least one completed positive-order chunk. Identity/ownership
-witness, per-zone managed-page publication, full nonzero traversal and
-both outer/public gates are qualified under the independently reviewed
-bounded normal/nonfaulting early-boot contract. Global totalram zero,
-slab unavailable, IRQs masked, CPU0 continuity and fresh bridge intact.
-The read-only firmware guard remains unchanged. No active early-false
-or error reporting on the passing lane. No actual individual anon/type
-outcome, stat value, release count or arbitrary hardware safety claim.
+MM3B8D1 physically passed the accepted complete stable GREEN/BLUE striped
+decoder (operator report). Every selected admitted chunk completes the
+cumulative C4 validation and genuine zero-bad gate, then the original head
+cpupid/private/flags normalization and pre-clear preparation prefix.
+The actual last metadata store precedes COMPLETE. At least one positive-order
+chunk completed enabled tail validation; the full nonzero traversal,
+per-zone managed-page publication, identity/ownership witness and both
+outer/public gates remain qualified under the independently reviewed bounded
+normal/nonfaulting contract. Global totalram zero, slab unavailable, IRQs
+masked, CPU0 continuity and fresh bridge intact. No claim of individual
+init/anon/type values, release count, stat value or live memory readback.
 
-The C metadata/validation phase is complete, not complete preparation
-or allocator readiness. The stop precedes page_cpupid_reset_last(page),
-head flags/private normalization and all subsequent preparation.
-No buddy insertion, mem_init, slab initialization or UFS I/O proven.
-Next phase requires a separately reviewed bounded plan and explicit
-cadence reacceptance before further implementation or flash.
+D1 stops before physical data-page clearing and all later preparation or
+buddy insertion. Disabled prefix hooks are not claimed as executed calls.
+No allocator readiness, mem_init, slab initialization or UFS I/O proven.
+D2 is the next accepted checkpoint, but its distinct data-PA ownership,
+mapping, lifetime, unpoisoned-memory and instruction-access foundation
+remains OPEN. No D2 implementation or flash until the pre-clear gates close.
 
 Build-input provenance and exact rollback: `docs/CURRENT.md`.
-Phase closure: `docs/2026-11-28-mm-core-init-mm3b8c-phase-proof.md`.
-Decoder: `docs/bring-up-lineage.html#mm3b8c4`.
+D1 proof: `docs/2026-11-28-mm-core-init-mm3b8d1-proof.md`.
+Decoder: `docs/bring-up-lineage.html#mm3b8d1`.
